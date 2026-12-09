@@ -1,6 +1,6 @@
 {
   "name": "@bitexpert/opencode-bifrost-skills",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Install Agent Skills from a Bifrost gateway skills repository into OpenCode 2",
   "type": "module",
   "exports": {
